@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pablo Tovar Pareja, Computer Science Engineering graduate</title>
+  <meta name="description" content="Portfolio of Pablo Tovar Pareja, Computer Science Engineering graduate specialising in Computer Engineering: projects, skills and education.">
+  <link rel="canonical" href="https://pablotp02.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://pablotp02.github.io/">
+  <link rel="alternate" hreflang="en" href="https://pablotp02.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://pablotp02.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://pablotp02.github.io/en/">
+  <meta property="og:title" content="Pablo Tovar Pareja, Computer Science Engineering graduate">
+  <meta property="og:description" content="Portfolio of Pablo Tovar Pareja, Computer Science Engineering graduate specialising in Computer Engineering: projects, skills and education.">
+  <meta property="og:image" content="https://pablotp02.github.io/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <!-- Applies the saved theme before painting, to avoid a flash -->
+  <script>
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio">Pablo Tovar</a>
+
+      <nav class="nav" id="menu" aria-label="Main">
+        <a href="#proyectos">Projects</a>
+        <a href="#habilidades">Skills</a>
+        <a href="#experiencia">Experience</a>
+        <a href="#formacion">Education</a>
+        <a href="#sobre-mi">About me</a>
+        <a href="#contacto">Contact</a>
+      </nav>
+
+      <div class="tools">
+        <a class="icon-btn lang-btn" href="../index.html" lang="es" hreflang="es" aria-label="Ver esta página en español" title="Español"><svg viewBox="0 0 24 24" aria-hidden="true"><clipPath id="flag-es"><circle cx="12" cy="12" r="10"/></clipPath><g clip-path="url(#flag-es)"><rect width="24" height="24" fill="#AA151B"/><rect y="6" width="24" height="12" fill="#F1BF00"/></g><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-opacity=".3"/></svg></a>
+        <button class="icon-btn" id="tema" type="button" aria-label="Change theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HOME ============ -->
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Pablo<br>Tovar Pareja</h1>
+          <p class="role">Computer Science Engineering graduate, specialising in Computer Engineering</p>
+          <p class="lead">I like to understand how systems work, from hardware to software, and to apply that to real-world problems.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#proyectos">View projects</a>
+            <a class="btn" href="../cv/CV-Pablo-Tovar-EN.pdf" download>Download CV</a>
+            <a class="btn" href="#contacto">Contact</a>
+          </div>
+        </div>
+
+        <figure class="photo">
+          <span class="photo-fallback" aria-hidden="true">PT</span>
+          <img src="../img/foto.jpg" alt="Portrait of Pablo Tovar Pareja" width="800" height="1000" onerror="this.remove()">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="proyectos" class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Projects</h2>
+          <div>
+
+            <article class="entry project">
+              <a class="project-media" href="projects/smart-irrigation-thesis.html" tabindex="-1" aria-hidden="true">
+                <img src="../img/tfg/01-circuito.jpeg" alt="" width="1600" height="900" loading="lazy">
+              </a>
+              <div>
+                <h3><a href="projects/smart-irrigation-thesis.html">Smart Irrigation System with Efficient Energy Management</a></h3>
+                <p class="meta">Final Degree Project (TFG), Feb – Sep 2026. Grade: 9.5/10 (Outstanding).</p>
+                <p>An end-to-end IoT automatic irrigation system. A battery-powered ESP32 node decides when to water based on soil moisture, a web application shows the state of the system at any time, and a backend sends automatic alerts by Telegram and email.</p>
+                <p class="role-line"><strong>My role:</strong> full development of the project, from start to finish, with the guidance of my thesis supervisor.</p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>C</li>
+                  <li>ESP-IDF</li>
+                  <li>FreeRTOS</li>
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>PostgreSQL</li>
+                  <li>JavaScript</li>
+                  <li>Docker</li>
+                </ul>
+                <p class="links">
+                  <a class="btn btn-sm btn-primary" href="projects/smart-irrigation-thesis.html">Read more</a>
+                  <a class="btn btn-sm" href="https://github.com/pablotp02/tfg-riego-esp32">Code</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="entry project">
+              <a class="project-media" href="projects/atmira-hackathon.html" tabindex="-1" aria-hidden="true">
+                <img src="../img/hackathon/01-resultado.jpg" alt="" width="1600" height="900" loading="lazy">
+              </a>
+              <div>
+                <h3><a href="projects/atmira-hackathon.html">Data Quality Guardian</a></h3>
+                <p class="meta">Atmira OpenAI and Big Data Chair hackathon, 22 Jun – 8 Jul 2026. Team of two. 2nd place in the Junior category.</p>
+                <p>A system that detects anomalies in e-commerce data. It uses generative AI to propose validation rules and test cases, which a person reviews before they are applied. It detects 10 of the 11 types of anomaly injected into a synthetic dataset.</p>
+                <p class="role-line"><strong>My role:</strong> pipeline architecture, dataset and anomaly injection, prompts, test runner, dashboard and stability analysis.</p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>Python</li>
+                  <li>OpenAI</li>
+                  <li>pandas</li>
+                  <li>Streamlit</li>
+                </ul>
+                <p class="links">
+                  <a class="btn btn-sm btn-primary" href="projects/atmira-hackathon.html">Read more</a>
+                  <a class="btn btn-sm" href="https://github.com/pablotp02/atmira-hackathon-dataquality">Code</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="entry project">
+              <a class="project-media" href="projects/basketball-court-reservations.html" tabindex="-1" aria-hidden="true">
+                <img src="../img/reservas-baloncesto/01-menu_inicio.png" alt="" width="1365" height="598" loading="lazy">
+              </a>
+              <div>
+                <h3><a href="projects/basketball-court-reservations.html">Basketball court reservation system</a></h3>
+                <p class="meta">Web Programming module project, Sep – Dec 2024. Group of four.</p>
+                <p>A web application for booking basketball courts, with a customer area and an administration area. Customers create, change and cancel bookings, including with a multi-session pass (bono), and administrators manage courts, equipment and bookings.</p>
+                <p class="role-line"><strong>My role:</strong> court management and booking deletion in the admin panel, the login developed together with a teammate, and visual consistency across views.</p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>Java</li>
+                  <li>Servlets</li>
+                  <li>JSP</li>
+                  <li>MySQL</li>
+                  <li>JavaScript</li>
+                  <li>Apache Tomcat</li>
+                </ul>
+                <p class="links">
+                  <a class="btn btn-sm btn-primary" href="projects/basketball-court-reservations.html">Read more</a>
+                  <a class="btn btn-sm" href="https://github.com/pablotp02/basketball-court-reservation-system">Code</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="entry project">
+              <a class="project-media" href="projects/blackjack-client-server.html" tabindex="-1" aria-hidden="true">
+                <img src="../img/blackjack/02-partida.png" alt="" width="1294" height="741" loading="lazy">
+              </a>
+              <div>
+                <h3><a href="projects/blackjack-client-server.html">Multiplayer Blackjack over a network</a></h3>
+                <p class="meta">Computer Networks module project, Oct 2024. Individual project.</p>
+                <p>A two-player Blackjack game over a network, with a C/C++ server that serves several clients at once over TCP. It handles user registration and authentication, player matching, turns and disconnections.</p>
+                <p class="role-line"><strong>My role:</strong> sole author. Game and service logic, built on a client-server template and on the protocol set by the assignment.</p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>C/C++</li>
+                  <li>TCP sockets</li>
+                  <li>select()</li>
+                  <li>Linux</li>
+                </ul>
+                <p class="links">
+                  <a class="btn btn-sm btn-primary" href="projects/blackjack-client-server.html">Read more</a>
+                  <a class="btn btn-sm" href="https://github.com/pablotp02/blackjack-client-server">Code</a>
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="habilidades" class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Skills</h2>
+          <div>
+            <dl class="rows">
+              <div class="row">
+                <dt>Main languages</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>Python</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Also worked with</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>Java</li>
+                    <li>JavaScript</li>
+                    <li>SQL</li>
+                    <li>PL/SQL</li>
+                    <li>VHDL</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Embedded systems and hardware</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>ESP32</li>
+                    <li>ESP-IDF</li>
+                    <li>FreeRTOS</li>
+                    <li>PlatformIO</li>
+                    <li>Arduino</li>
+                    <li>UART</li>
+                    <li>I2C</li>
+                    <li>RS485 and Modbus RTU</li>
+                    <li>FPGA</li>
+                    <li>KiCad</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Web development</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Chart.js</li>
+                    <li>FastAPI</li>
+                    <li>SQLAlchemy</li>
+                    <li>Pydantic</li>
+                    <li>JSP and Servlets</li>
+                    <li>REST API</li>
+                    <li>PostgreSQL</li>
+                    <li>MySQL</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Data and AI</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>pandas</li>
+                    <li>Streamlit</li>
+                    <li>OpenAI API</li>
+                    <li>Faker</li>
+                    <li>ETL</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Networking</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>TCP/IP</li>
+                    <li>VLAN</li>
+                    <li>OSPF</li>
+                    <li>EIGRP</li>
+                    <li>NAT</li>
+                    <li>ACL</li>
+                    <li>Wireshark</li>
+                    <li>Cisco and Packet Tracer</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Systems and tools</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>Linux</li>
+                    <li>Bash</li>
+                    <li>Git and GitHub</li>
+                    <li>Docker and Docker Compose</li>
+                    <li>Apache</li>
+                    <li>Nginx</li>
+                    <li>LaTeX</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Soft skills</dt>
+                <dd>
+                  <ul class="plain">
+                    <li><strong>Teamwork.</strong> I have worked in a group of four (a booking web application) and as a pair (hackathon), dividing up features and coordinating with the rest of the team.</li>
+                    <li><strong>Problem solving.</strong> In the Blackjack project I had to anticipate edge cases, such as a disconnection in the middle of a game or the same user logging in twice. In my thesis I found that one of the sensors (the INA219) was faulty.</li>
+                    <li><strong>Self-learning.</strong> At the hackathon neither of us had any experience in data analysis, and I learned pandas, Streamlit and how to work with language models on the go, by building the project.</li>
+                    <li><strong>Adapting to setbacks.</strong> In my thesis I carried on with a temporary prototype until the final sensors arrived and, when one turned out to be faulty, I moved on to other tasks while waiting for a replacement, so as to finish on time.</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experiencia" class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Experience</h2>
+          <div>
+            <p class="statement">I don't have professional experience in IT yet. The closest things are my degree projects and my participation in a hackathon.</p>
+
+            <article class="entry">
+              <h3>Atmira OpenAI and Big Data Chair hackathon</h3>
+              <p class="meta">Team event, as students. 22 Jun – 8 Jul 2026</p>
+              <p>I took part with Data Quality Guardian, a system for detecting anomalies in data, and we came 2nd in the Junior category. <a href="projects/atmira-hackathon.html">View the project</a>.</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="formacion" class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Education</h2>
+          <div>
+            <dl class="rows">
+              <div class="row">
+                <dt>Bachelor's degree in Computer Science Engineering</dt>
+                <dd>Specialisation in Computer Engineering. University of Córdoba. 2021–2026.</dd>
+              </div>
+              <div class="row">
+                <dt>What I studied</dt>
+                <dd>
+                  <ul class="plain">
+                    <li><strong>Embedded systems and IoT:</strong> C programming on ESP32 and Arduino, FreeRTOS, state machines, serial and industrial communication, and power management.</li>
+                    <li><strong>Web development and databases:</strong> full-stack applications with Java (MVC, JSP and Servlets) and Python (REST APIs), and relational databases with SQL and PL/SQL.</li>
+                    <li><strong>Operating systems and systems programming:</strong> processes, threads, signals and shared memory in C, TCP sockets and Linux administration.</li>
+                    <li><strong>Computer networks:</strong> static and dynamic routing, VLANs, NAT, DHCP and ACLs, on real Cisco equipment and in Packet Tracer.</li>
+                    <li><strong>Digital design:</strong> programmable hardware with VHDL on FPGAs.</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>Languages</dt>
+                <dd>Spanish, native. English, C1 (Cambridge).</dd>
+              </div>
+            </dl>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ME ============ -->
+    <section id="sobre-mi" class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">About me</h2>
+          <div>
+            <p>I graduated in Computer Science Engineering from the University of Córdoba, specialising in Computer Engineering.</p>
+            <p>Since I was a child I have been curious about how computers and the other machines we use every day work. I wanted to understand them from the inside: from the hardware to the software, including the communication between systems.</p>
+            <p>For me, programming is what lets you go from understanding things to building them, and with that, solve everything from everyday problems to far more complex ones.</p>
+            <p>I want to work in IT. I am looking for my first professional experience, in an environment where I can contribute from the start and keep learning.</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contacto" class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Contact</h2>
+          <div>
+            <p>If you'd like to talk about a project or an opportunity, get in touch.</p>
+            <ul class="contact">
+              <li><a class="btn btn-primary btn-icon" href="mailto:pablotovar02@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"/></svg></a></li>
+              <li><a class="btn btn-icon" href="https://www.linkedin.com/in/pablotovarpareja" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
+              <li><a class="btn btn-icon" href="https://github.com/pablotp02" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+              <li><a class="btn" href="../cv/CV-Pablo-Tovar-EN.pdf" download>Download CV</a></li>
+            </ul>
+
+            <a class="next" href="#inicio">Back to top</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Pablo Tovar Pareja</p>
+    </div>
+  </footer>
+</body>
+</html>

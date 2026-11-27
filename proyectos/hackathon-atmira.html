@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Quality Guardian | Pablo Tovar</title>
+  <meta name="description" content="Detalle del proyecto Data Quality Guardian, desarrollado en el Hackathon de la Cátedra Atmira OpenAI y Big Data por Pablo Tovar.">
+  <link rel="canonical" href="https://pablotp02.github.io/proyectos/hackathon-atmira.html">
+  <link rel="alternate" hreflang="es" href="https://pablotp02.github.io/proyectos/hackathon-atmira.html">
+  <link rel="alternate" hreflang="en" href="https://pablotp02.github.io/en/projects/atmira-hackathon.html">
+  <link rel="alternate" hreflang="x-default" href="https://pablotp02.github.io/proyectos/hackathon-atmira.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://pablotp02.github.io/proyectos/hackathon-atmira.html">
+  <meta property="og:title" content="Data Quality Guardian | Pablo Tovar">
+  <meta property="og:description" content="Detalle del proyecto Data Quality Guardian, desarrollado en el Hackathon de la Cátedra Atmira OpenAI y Big Data por Pablo Tovar.">
+  <meta property="og:image" content="https://pablotp02.github.io/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html#inicio">Pablo Tovar</a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="../index.html#proyectos">Proyectos</a>
+        <a href="../index.html#habilidades">Habilidades</a>
+        <a href="../index.html#experiencia">Experiencia</a>
+        <a href="../index.html#formacion">Formación</a>
+        <a href="../index.html#sobre-mi">Sobre mí</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="tools">
+        <a class="icon-btn lang-btn" href="../en/projects/atmira-hackathon.html" lang="en" hreflang="en" aria-label="View this page in English" title="English"><svg viewBox="0 0 24 24" aria-hidden="true"><clipPath id="flag-uk"><circle cx="12" cy="12" r="10"/></clipPath><g clip-path="url(#flag-uk)"><rect width="24" height="24" fill="#012169"/><path d="M0 0L24 24M24 0L0 24" stroke="#fff" stroke-width="4"/><path d="M0 0L24 24M24 0L0 24" stroke="#C8102E" stroke-width="1.6"/><path d="M12 0V24M0 12H24" stroke="#fff" stroke-width="6"/><path d="M12 0V24M0 12H24" stroke="#C8102E" stroke-width="3.6"/></g><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-opacity=".3"/></svg></a>
+        <button class="icon-btn" id="tema" type="button" aria-label="Cambiar tema">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-head">
+      <div class="wrap">
+        <a class="back" href="../index.html#proyectos">Volver a proyectos</a>
+        <h1>Data Quality Guardian</h1>
+        <p class="meta">Hackathon de la Cátedra Atmira OpenAI y Big Data, del 22 de junio al 8 de julio de 2026. Proyecto en pareja. 2.º puesto en la categoría Junior.</p>
+        <div class="gallery" role="region" aria-roledescription="carrusel" aria-label="Imágenes del proyecto">
+          <ul class="gallery-track" tabindex="0" aria-label="Imágenes">
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 6">
+              <figure>
+                <div class="gallery-frame"><img src="../img/hackathon/01-resultado.jpg" alt="Página de resultados y métricas del dashboard: 90,9 % de tasa de detección, 53 anomalías inyectadas y 10 de 11 tipos detectados." width="1600" height="900"></div>
+                <figcaption>Resultados y métricas de detección.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 6">
+              <figure>
+                <div class="gallery-frame"><img src="../img/hackathon/02-revision_reglas.jpg" alt="Página de revisión de reglas, con la tabla de reglas propuestas por la IA que una persona aprueba o descarta." width="1600" height="900" loading="lazy"></div>
+                <figcaption>Revisión de las reglas propuestas por la IA.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 6">
+              <figure>
+                <div class="gallery-frame"><img src="../img/hackathon/03-diagrama.jpg" alt="Diagrama de la arquitectura del pipeline, desde el dataset sintético hasta el dashboard." width="1600" height="900" loading="lazy"></div>
+                <figcaption>Arquitectura del pipeline.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 6">
+              <figure>
+                <div class="gallery-frame"><img src="../img/hackathon/04-estabilidad.jpg" alt="Página de estabilidad del sistema, con el análisis de la consistencia del modelo entre ejecuciones." width="1600" height="900" loading="lazy"></div>
+                <figcaption>Análisis de estabilidad del sistema.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 6">
+              <figure>
+                <div class="gallery-frame"><img src="../img/hackathon/05-tests_ia.jpg" alt="Página de tests generados por la IA, con el resultado de cada uno: correcto, fallo o pendiente." width="1600" height="900" loading="lazy"></div>
+                <figcaption>Tests generados por la IA y su resultado.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 6">
+              <figure>
+                <div class="gallery-frame"><img src="../img/hackathon/06-terminal.png" alt="Salida por terminal de la ejecución del pipeline, con las métricas de evaluación y el detalle por tipo de anomalía." width="1600" height="900" loading="lazy"></div>
+                <figcaption>Ejecución del pipeline por terminal.</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="gallery-bar">
+            <button class="icon-btn gallery-btn" type="button" data-dir="-1" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <p class="gallery-count" aria-live="polite">1 de 6</p>
+            <button class="icon-btn gallery-btn" type="button" data-dir="1" aria-label="Imagen siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Contexto</h2>
+          <div>
+            <p>Este proyecto nació en el Hackathon de la Cátedra Atmira OpenAI y Big Data, que se celebró entre el 22 de junio y el 8 de julio de 2026, para resolver el reto «Mejora de la calidad del dato y reducción de incidencias en producción».</p>
+            <p>El problema de partida es habitual: los errores en los datos llegan a producción porque la validación se hace a mano, es lenta y no cubre todos los casos. Además, la mayoría de las validaciones solo comprueban que el dato esté bien formado, pero no que
+              la lógica de las transformaciones ETL produzca el resultado correcto, y el reto pedía cubrir las dos cosas.</p>
+            <p>Nuestra solución usa IA generativa para proponer reglas de calidad del dato y casos de prueba de las transformaciones, y una persona revisa las reglas antes de aplicarlas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Mi rol</h2>
+          <div>
+            <p>Proyecto en pareja, desarrollado como estudiantes. Ninguno de los dos teníamos experiencia previa en análisis de datos.</p>
+            <p>Mi parte fue el diseño de la arquitectura del pipeline y su ejecución con un único comando, la generación del dataset sintético y su análisis estadístico, la inyección de anomalías, el rediseño de los prompts para que el modelo devolviera reglas y tests en JSON con formatos estrictos, la ampliación del motor de validación, el ejecutor de tests, el dashboard de Streamlit de ocho páginas, el módulo de análisis de estabilidad y la ampliación del informe en PDF.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Cómo lo hicimos</h2>
+          <div>
+            <dl class="rows">
+              <div class="row">
+                <dt>Pipeline</dt>
+                <dd>Un único comando ejecuta todo el flujo en Python: genera un dataset sintético de comercio electrónico (clientes, productos, pedidos y líneas de pedido), hace un análisis estadístico, le inyecta anomalías controladas, genera reglas y tests con IA, los aplica y evalúa los resultados.</dd>
+              </div>
+              <div class="row">
+                <dt>IA y supervisión humana</dt>
+                <dd>GPT-4o-mini recibe el perfil estadístico del dataset y la descripción de las transformaciones, y propone reglas de calidad y casos de prueba (unitarios, de integración, casos límite y de aceptación). Una persona revisa y aprueba las reglas antes de que se ejecuten, para que la IA no actúe como una caja negra.</dd>
+              </div>
+              <div class="row">
+                <dt>Dato y transformación</dt>
+                <dd>Separamos la validación del dato (un motor de reglas) de la validación de la transformación (un ejecutor que comprueba la lógica contra entradas conocidas), porque son problemas distintos que necesitan mecanismos distintos.</dd>
+              </div>
+              <div class="row">
+                <dt>Evaluación</dt>
+                <dd>Para medir el sistema inyectamos 53 anomalías de 11 tipos: desde triviales (un email sin formato válido, un precio negativo) hasta de negocio (el total de un pedido incorrecto), de cruce de tablas (stock superado) y estadísticas (precios atípicos dentro de su categoría).</dd>
+              </div>
+              <div class="row">
+                <dt>Estabilidad</dt>
+                <dd>Cada ejecución guarda en un historial las reglas generadas. Bajo demanda, el sistema pide a la IA que analice si sus propias respuestas son consistentes entre ejecuciones, para saber si se puede confiar en ella.</dd>
+              </div>
+              <div class="row">
+                <dt>Dashboard</dt>
+                <dd>Aplicación interactiva en Streamlit, con ocho páginas. Permite ejecutar el pipeline en directo, regenerar el dataset con una semilla aleatoria para comprobar que el sistema generaliza, y exportar un informe en PDF.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Resultado</h2>
+          <div>
+            <p>Sobre el dataset sintético con 53 anomalías inyectadas, el sistema detecta 10 de los 11 tipos de anomalía (un 90,9 %). El tipo que no detecta es el de una fecha de registro de un cliente posterior a su primer pedido, que exige cruzar dos tablas y quedó pendiente en el motor de validación. Preferimos mostrar esta limitación en lugar de ocultarla.</p>
+            <p>Quedamos en 2.º puesto en la categoría Junior del hackathon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Lo que aprendí</h2>
+          <div>
+            <p>Aprendí que el diseño del prompt y de la lógica que rodea al modelo importa tanto como el propio modelo, y que el control humano es lo que hace fiable un sistema con IA.</p>
+            <p>También que mostrar una limitación con su explicación convence más que presentar un resultado perfecto, y que trabajar en equipo con ramas de Git y un reparto claro de tareas acelera mucho la entrega.</p>
+            <p>Por último, tuve que aprender de forma autodidacta pandas, Streamlit y el trabajo con modelos de lenguaje, a la vez y sobre la marcha, para construir un prototipo funcional en pocas semanas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Tecnologías y código</h2>
+          <div>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>Python</li>
+              <li>OpenAI API (GPT-4o-mini)</li>
+              <li>pandas</li>
+              <li>Faker</li>
+              <li>Streamlit</li>
+              <li>ReportLab</li>
+              <li>Git y GitHub</li>
+            </ul>
+            <p class="links">
+              <a class="btn btn-primary" href="https://github.com/pablotp02/atmira-hackathon-dataquality">Ver el código en GitHub</a>
+            </p>
+            <a class="next" href="../index.html#proyectos">Volver a proyectos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Pablo Tovar Pareja</p>
+    </div>
+  </footer>
+</body>
+</html>

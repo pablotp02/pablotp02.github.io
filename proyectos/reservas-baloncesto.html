@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservas de pistas de baloncesto | Pablo Tovar</title>
+  <meta name="description" content="Detalle del sistema web de reservas de pistas de baloncesto, proyecto en grupo de la asignatura Programación Web, desarrollado por Pablo Tovar.">
+  <link rel="canonical" href="https://pablotp02.github.io/proyectos/reservas-baloncesto.html">
+  <link rel="alternate" hreflang="es" href="https://pablotp02.github.io/proyectos/reservas-baloncesto.html">
+  <link rel="alternate" hreflang="en" href="https://pablotp02.github.io/en/projects/basketball-court-reservations.html">
+  <link rel="alternate" hreflang="x-default" href="https://pablotp02.github.io/proyectos/reservas-baloncesto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://pablotp02.github.io/proyectos/reservas-baloncesto.html">
+  <meta property="og:title" content="Reservas de pistas de baloncesto | Pablo Tovar">
+  <meta property="og:description" content="Detalle del sistema web de reservas de pistas de baloncesto, proyecto en grupo de la asignatura Programación Web, desarrollado por Pablo Tovar.">
+  <meta property="og:image" content="https://pablotp02.github.io/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html#inicio">Pablo Tovar</a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="../index.html#proyectos">Proyectos</a>
+        <a href="../index.html#habilidades">Habilidades</a>
+        <a href="../index.html#experiencia">Experiencia</a>
+        <a href="../index.html#formacion">Formación</a>
+        <a href="../index.html#sobre-mi">Sobre mí</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="tools">
+        <a class="icon-btn lang-btn" href="../en/projects/basketball-court-reservations.html" lang="en" hreflang="en" aria-label="View this page in English" title="English"><svg viewBox="0 0 24 24" aria-hidden="true"><clipPath id="flag-uk"><circle cx="12" cy="12" r="10"/></clipPath><g clip-path="url(#flag-uk)"><rect width="24" height="24" fill="#012169"/><path d="M0 0L24 24M24 0L0 24" stroke="#fff" stroke-width="4"/><path d="M0 0L24 24M24 0L0 24" stroke="#C8102E" stroke-width="1.6"/><path d="M12 0V24M0 12H24" stroke="#fff" stroke-width="6"/><path d="M12 0V24M0 12H24" stroke="#C8102E" stroke-width="3.6"/></g><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-opacity=".3"/></svg></a>
+        <button class="icon-btn" id="tema" type="button" aria-label="Cambiar tema">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-head">
+      <div class="wrap">
+        <a class="back" href="../index.html#proyectos">Volver a proyectos</a>
+        <h1>Sistema de reservas de pistas de baloncesto</h1>
+        <p class="meta">Proyecto de Programación Web, septiembre – diciembre de 2024. En grupo de cuatro personas.</p>
+        <div class="gallery" role="region" aria-roledescription="carrusel" aria-label="Imágenes del proyecto">
+          <ul class="gallery-track" tabindex="0" aria-label="Imágenes">
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/01-menu_inicio.png" alt="Pantalla de bienvenida de la aplicación, con los botones para iniciar sesión y registrarse." width="1365" height="598"></div>
+                <figcaption>Pantalla de bienvenida.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/02-inicio_admin.png" alt="Panel de administración, con la lista de clientes y los botones para gestionar pistas, materiales y reservas." width="1349" height="597"></div>
+                <figcaption>Panel de administración.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/03-alta_pista.png" alt="Formulario para dar de alta una pista, con su nombre, disponibilidad, si es exterior, tamaño y número máximo de jugadores." width="1365" height="598" loading="lazy"></div>
+                <figcaption>Alta de una pista.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/04-modificar_estado_pista.png" alt="Tabla de pistas con su tamaño y estado actual, y un desplegable en cada una para cambiar su disponibilidad." width="1349" height="598" loading="lazy"></div>
+                <figcaption>Modificación del estado de las pistas.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/05-eliminar_reservas.png" alt="Tabla de reservas futuras con su fecha, duración, pista y precio, y un icono de papelera para eliminar cada una." width="1365" height="598" loading="lazy"></div>
+                <figcaption>Eliminación de reservas futuras.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/06-inicio_cliente.png" alt="Pantalla de inicio del cliente, con sus datos y los botones para modificar datos, consultar, realizar, modificar y cancelar reservas, reservar con bono y buscar pistas disponibles." width="1365" height="597" loading="lazy"></div>
+                <figcaption>Inicio del cliente.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="7 de 7">
+              <figure>
+                <div class="gallery-frame"><img src="../img/reservas-baloncesto/07-realizar_reserva_bono.png" alt="Formulario de reserva con bono, con los datos del bono (sesiones disponibles y fecha de caducidad) y los campos de tipo de reserva, fecha, duración, pista y número de jugadores." width="1364" height="530" loading="lazy"></div>
+                <figcaption>Reserva con bono, desde el área de cliente.</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="gallery-bar">
+            <button class="icon-btn gallery-btn" type="button" data-dir="-1" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <p class="gallery-count" aria-live="polite">1 de 7</p>
+            <button class="icon-btn gallery-btn" type="button" data-dir="1" aria-label="Imagen siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Contexto</h2>
+          <div>
+            <p>Proyecto de la asignatura de Programación Web, desarrollado de forma incremental a lo largo de tres entregas. El resultado es una aplicación web para gestionar las reservas de pistas de baloncesto, con dos tipos de usuario: los clientes, que reservan, y los administradores, que gestionan las pistas, sus materiales y las reservas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Mi rol</h2>
+          <div>
+            <p>Proyecto en grupo de cuatro personas. En el panel de administración desarrollé las funcionalidades de dar de alta pistas, listarlas, modificar su estado y eliminar reservas: el servlet, la vista JSP, los estilos CSS y, donde había formulario, la validación en JavaScript. Implementé el login en colaboración con un compañero.</p>
+            <p>También me ocupé de la coherencia de estilos entre vistas y de la navegación entre ellas, y al final documenté el recorrido por la aplicación en un mapa de navegación.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Cómo lo hicimos</h2>
+          <div>
+            <dl class="rows">
+              <div class="row">
+                <dt>Arquitectura</dt>
+                <dd>Aplicación Java con el patrón MVC, sobre servlets y JSP, desplegada en Apache Tomcat. Cada funcionalidad sigue el mismo recorrido: un servlet atiende la petición GET y prepara los datos en un bean, una vista JSP los muestra, y otro servlet procesa el formulario (POST). El registro, el login y la modificación de usuario se resuelven con controladores JSP.</dd>
+              </div>
+              <div class="row">
+                <dt>Capas y datos</dt>
+                <dd>La lógica de negocio (jugadores, pistas, materiales y reservas) está separada del acceso a datos. Este se hace con clases DAO que consultan una base de datos MySQL mediante JDBC, con las consultas SQL en un archivo de propiedades aparte del código Java. El esquema relacional tiene tablas para jugadores, pistas, materiales, bonos y reservas, con una tabla específica por cada tipo de reserva.</dd>
+              </div>
+              <div class="row">
+                <dt>Reservas</dt>
+                <dd>Hay reservas individuales, infantiles, familiares, de adultos y con bono, creadas con el patrón Factory. El precio depende de la duración, hay un descuento por antigüedad del jugador y un bono de cinco sesiones con descuento y caducidad de un año. Una reserva se debe hacer con al menos seis horas de antelación y no puede coincidir con otra en la misma pista.</dd>
+              </div>
+              <div class="row">
+                <dt>Pistas y materiales</dt>
+                <dd>Cada pista puede tener materiales asociados (pelotas, canastas y conos) con límites por tipo, y un material no apto para exterior no se puede asociar a una pista exterior. Las reglas están en la lógica de negocio y no en las vistas.</dd>
+              </div>
+              <div class="row">
+                <dt>Control de acceso</dt>
+                <dd>Un filtro intercepta todas las peticiones: las únicas páginas públicas son las de inicio, login y registro (además de los recursos estáticos), y las rutas de administración y de cliente solo se pueden abrir con el rol correspondiente.</dd>
+              </div>
+              <div class="row">
+                <dt>Interfaz</dt>
+                <dd>HTML, CSS y JavaScript sin frameworks. Cada vista tiene sus propios estilos, los formularios se validan en el navegador antes de enviarse, y los errores se muestran en páginas dedicadas.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Resultado</h2>
+          <div>
+            <p>El resultado es una aplicación funcional con un área de cliente y otra de administración. Cubre el registro y el acceso, la gestión de pistas y de materiales, y el ciclo completo de las reservas: crearlas, consultarlas, modificarlas y cancelarlas.</p>
+            <p>Tiene limitaciones propias de un proyecto de clase. Las contraseñas de los usuarios se guardan sin cifrar, algo que en un sistema real no sería aceptable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Lo que aprendí</h2>
+          <div>
+            <p>Aprendí a estructurar una aplicación web en capas, separando la interfaz, la lógica de negocio y el acceso a datos.</p>
+            <p>En cuanto al trabajo en equipo, nos reuníamos para decidir entre los cuatro cómo plantear cada parte y quién se encargaba de qué, teniendo en cuenta la opinión de cada miembro del grupo.
+              De ahí me llevo que organizarse y repartir bien las tareas pesa tanto como programar, y que hay que saber explicar tus ideas con claridad, además de saber escuchar también las de los demás.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Tecnologías y código</h2>
+          <div>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>Java</li>
+              <li>Servlets</li>
+              <li>JSP</li>
+              <li>JDBC</li>
+              <li>MySQL</li>
+              <li>Apache Tomcat</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Git y GitHub</li>
+            </ul>
+            <p class="links">
+              <a class="btn btn-primary" href="https://github.com/pablotp02/basketball-court-reservation-system">Ver el código en GitHub</a>
+            </p>
+            <a class="next" href="../index.html#proyectos">Volver a proyectos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Pablo Tovar Pareja</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basketball court reservation system | Pablo Tovar</title>
+  <meta name="description" content="Details of the basketball court reservation web system, a group project for the Web Programming module, developed by Pablo Tovar.">
+  <link rel="canonical" href="https://pablotp02.github.io/en/projects/basketball-court-reservations.html">
+  <link rel="alternate" hreflang="es" href="https://pablotp02.github.io/proyectos/reservas-baloncesto.html">
+  <link rel="alternate" hreflang="en" href="https://pablotp02.github.io/en/projects/basketball-court-reservations.html">
+  <link rel="alternate" hreflang="x-default" href="https://pablotp02.github.io/proyectos/reservas-baloncesto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://pablotp02.github.io/en/projects/basketball-court-reservations.html">
+  <meta property="og:title" content="Basketball court reservation system | Pablo Tovar">
+  <meta property="og:description" content="Details of the basketball court reservation web system, a group project for the Web Programming module, developed by Pablo Tovar.">
+  <meta property="og:image" content="https://pablotp02.github.io/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html#inicio">Pablo Tovar</a>
+
+      <nav class="nav" id="menu" aria-label="Main">
+        <a href="../index.html#proyectos">Projects</a>
+        <a href="../index.html#habilidades">Skills</a>
+        <a href="../index.html#experiencia">Experience</a>
+        <a href="../index.html#formacion">Education</a>
+        <a href="../index.html#sobre-mi">About me</a>
+        <a href="../index.html#contacto">Contact</a>
+      </nav>
+
+      <div class="tools">
+        <a class="icon-btn lang-btn" href="../../proyectos/reservas-baloncesto.html" lang="es" hreflang="es" aria-label="Ver esta página en español" title="Español"><svg viewBox="0 0 24 24" aria-hidden="true"><clipPath id="flag-es"><circle cx="12" cy="12" r="10"/></clipPath><g clip-path="url(#flag-es)"><rect width="24" height="24" fill="#AA151B"/><rect y="6" width="24" height="12" fill="#F1BF00"/></g><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-opacity=".3"/></svg></a>
+        <button class="icon-btn" id="tema" type="button" aria-label="Change theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-head">
+      <div class="wrap">
+        <a class="back" href="../index.html#proyectos">Back to projects</a>
+        <h1>Basketball court reservation system</h1>
+        <p class="meta">Web Programming module project, September – December 2024. Group of four.</p>
+        <div class="gallery" role="region" aria-roledescription="carousel" aria-label="Project images">
+          <ul class="gallery-track" tabindex="0" aria-label="Images">
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="1 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/01-menu_inicio.png" alt="Welcome screen of the application, with the buttons to log in and to register." width="1365" height="598"></div>
+                <figcaption>Welcome screen.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="2 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/02-inicio_admin.png" alt="Administration panel, with the list of customers and the buttons to manage courts, equipment and bookings." width="1349" height="597"></div>
+                <figcaption>Administration panel.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="3 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/03-alta_pista.png" alt="Form to add a court, with its name, availability, whether it is outdoor, size and maximum number of players." width="1365" height="598" loading="lazy"></div>
+                <figcaption>Adding a court.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="4 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/04-modificar_estado_pista.png" alt="Table of courts with their size and current status, and a drop-down on each one to change its availability." width="1349" height="598" loading="lazy"></div>
+                <figcaption>Changing the status of courts.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="5 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/05-eliminar_reservas.png" alt="Table of future bookings with their date, duration, court and price, and a bin icon to delete each one." width="1365" height="598" loading="lazy"></div>
+                <figcaption>Deleting future bookings.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="6 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/06-inicio_cliente.png" alt="Customer home screen, with their details and the buttons to edit their data, view, make, change and cancel bookings, book with a pass and search for available courts." width="1365" height="597" loading="lazy"></div>
+                <figcaption>Customer home screen.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="slide" aria-label="7 of 7">
+              <figure>
+                <div class="gallery-frame"><img src="../../img/reservas-baloncesto/07-realizar_reserva_bono.png" alt="Booking form with a multi-session pass, showing the pass details (sessions available and expiry date) and the fields for booking type, date, duration, court and number of players." width="1364" height="530" loading="lazy"></div>
+                <figcaption>Booking with a pass, from the customer area.</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="gallery-bar">
+            <button class="icon-btn gallery-btn" type="button" data-dir="-1" aria-label="Previous image">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <p class="gallery-count" aria-live="polite">1 of 7</p>
+            <button class="icon-btn gallery-btn" type="button" data-dir="1" aria-label="Next image">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Context</h2>
+          <div>
+            <p>A project for the Web Programming module of my degree, developed incrementally over three submissions. The result is a web application for managing basketball court bookings, with two types of user: customers, who make bookings, and administrators, who manage the courts, their equipment and the bookings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">My role</h2>
+          <div>
+            <p>A group project with four people. In the administration panel I developed the features for adding courts, listing them, changing their status and deleting bookings: the servlet, the JSP view, the CSS styles and, wherever there was a form, the JavaScript validation. I implemented the login together with a teammate.</p>
+            <p>I was also in charge of keeping styles consistent across views and of the navigation between them, and at the end I documented the flow through the application in a navigation map.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">How we built it</h2>
+          <div>
+            <dl class="rows">
+              <div class="row">
+                <dt>Architecture</dt>
+                <dd>A Java application using the MVC pattern, built on servlets and JSP, deployed on Apache Tomcat. Every feature follows the same path: a servlet handles the GET request and prepares the data in a bean, a JSP view displays it, and another servlet processes the form (POST). Registration, login and user editing are handled with JSP controllers.</dd>
+              </div>
+              <div class="row">
+                <dt>Layers and data</dt>
+                <dd>The business logic (players, courts, equipment and bookings) is separate from data access. Data access is done with DAO classes that query a MySQL database through JDBC, with the SQL queries in a properties file separate from the Java code. The relational schema has tables for players, courts, equipment, passes and bookings, with a specific table for each type of booking.</dd>
+              </div>
+              <div class="row">
+                <dt>Bookings</dt>
+                <dd>There are individual, children's, family, adult and pass bookings, created with the Factory pattern. The price depends on the duration, there is a discount for how long the player has been registered, and a five-session pass with a discount and a one-year expiry. A booking must be made at least six hours in advance and cannot overlap with another one on the same court.</dd>
+              </div>
+              <div class="row">
+                <dt>Courts and equipment</dt>
+                <dd>Each court can have equipment associated with it (balls, hoops and cones) with limits per type, and equipment that is not suitable for outdoor use cannot be associated with an outdoor court. The rules are in the business logic and not in the views.</dd>
+              </div>
+              <div class="row">
+                <dt>Access control</dt>
+                <dd>A filter intercepts every request: the only public pages are the home, login and registration pages (plus static resources), and the administration and customer routes can only be opened with the corresponding role.</dd>
+              </div>
+              <div class="row">
+                <dt>Interface</dt>
+                <dd>HTML, CSS and JavaScript without frameworks. Each view has its own styles, forms are validated in the browser before they are sent, and errors are shown on dedicated pages.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Result</h2>
+          <div>
+            <p>The result is a working application with a customer area and an administration area. It covers registration and login, the management of courts and equipment, and the full life cycle of bookings: creating, viewing, changing and cancelling them.</p>
+            <p>It has the limitations typical of a university project. Users' passwords are stored in plain text, which would not be acceptable in a real system.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">What I learned</h2>
+          <div>
+            <p>I learned to structure a web application in layers, separating the interface, the business logic and data access.</p>
+            <p>As for teamwork, the four of us would meet to decide how to approach each part and who would take care of what, taking into account the opinion of every member of the group. What I take from that is that organising yourself and dividing tasks well matters as much as programming, and that you have to be able to explain your ideas clearly, as well as listen to other people's.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Technologies and code</h2>
+          <div>
+            <ul class="tags" aria-label="Technologies">
+              <li>Java</li>
+              <li>Servlets</li>
+              <li>JSP</li>
+              <li>JDBC</li>
+              <li>MySQL</li>
+              <li>Apache Tomcat</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Git and GitHub</li>
+            </ul>
+            <p class="links">
+              <a class="btn btn-primary" href="https://github.com/pablotp02/basketball-court-reservation-system">View the code on GitHub</a>
+            </p>
+            <a class="next" href="../index.html#proyectos">Back to projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Pablo Tovar Pareja</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blackjack multijugador en red | Pablo Tovar</title>
+  <meta name="description" content="Detalle del juego de Blackjack multijugador con arquitectura cliente-servidor sobre TCP, proyecto individual de la asignatura Redes, desarrollado por Pablo Tovar.">
+  <link rel="canonical" href="https://pablotp02.github.io/proyectos/blackjack-cliente-servidor.html">
+  <link rel="alternate" hreflang="es" href="https://pablotp02.github.io/proyectos/blackjack-cliente-servidor.html">
+  <link rel="alternate" hreflang="en" href="https://pablotp02.github.io/en/projects/blackjack-client-server.html">
+  <link rel="alternate" hreflang="x-default" href="https://pablotp02.github.io/proyectos/blackjack-cliente-servidor.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://pablotp02.github.io/proyectos/blackjack-cliente-servidor.html">
+  <meta property="og:title" content="Blackjack multijugador en red | Pablo Tovar">
+  <meta property="og:description" content="Detalle del juego de Blackjack multijugador con arquitectura cliente-servidor sobre TCP, proyecto individual de la asignatura Redes, desarrollado por Pablo Tovar.">
+  <meta property="og:image" content="https://pablotp02.github.io/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+    <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      var t = localStorage.getItem("tema");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html#inicio">Pablo Tovar</a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="../index.html#proyectos">Proyectos</a>
+        <a href="../index.html#habilidades">Habilidades</a>
+        <a href="../index.html#experiencia">Experiencia</a>
+        <a href="../index.html#formacion">Formación</a>
+        <a href="../index.html#sobre-mi">Sobre mí</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="tools">
+        <a class="icon-btn lang-btn" href="../en/projects/blackjack-client-server.html" lang="en" hreflang="en" aria-label="View this page in English" title="English"><svg viewBox="0 0 24 24" aria-hidden="true"><clipPath id="flag-uk"><circle cx="12" cy="12" r="10"/></clipPath><g clip-path="url(#flag-uk)"><rect width="24" height="24" fill="#012169"/><path d="M0 0L24 24M24 0L0 24" stroke="#fff" stroke-width="4"/><path d="M0 0L24 24M24 0L0 24" stroke="#C8102E" stroke-width="1.6"/><path d="M12 0V24M0 12H24" stroke="#fff" stroke-width="6"/><path d="M12 0V24M0 12H24" stroke="#C8102E" stroke-width="3.6"/></g><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-opacity=".3"/></svg></a>
+        <button class="icon-btn" id="tema" type="button" aria-label="Cambiar tema">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-head">
+      <div class="wrap">
+        <a class="back" href="../index.html#proyectos">Volver a proyectos</a>
+        <h1>Blackjack multijugador en red</h1>
+        <p class="meta">Proyecto de Redes, octubre de 2024. Proyecto individual.</p>
+        <div class="gallery" role="region" aria-roledescription="carrusel" aria-label="Imágenes del proyecto">
+          <ul class="gallery-track" tabindex="0" aria-label="Imágenes">
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 5">
+              <figure>
+                <div class="gallery-frame"><img src="../img/blackjack/01-registro_inicio_sesion.png" alt="Dos terminales con dos clientes que se registran con REGISTRO -u usuario -p contraseña; después inician sesión con USUARIO y PASSWORD, y el servidor los valida." width="1296" height="741"></div>
+                <figcaption>Registro de dos usuarios e inicio de sesión.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 5">
+              <figure>
+                <div class="gallery-frame"><img src="../img/blackjack/02-partida.png" alt="Dos terminales con dos clientes jugando una partida: cada uno inicia sesión, pide carta o se planta, y el servidor anuncia que gana JUGADOR2." width="1294" height="741" loading="lazy"></div>
+                <figcaption>Dos clientes jugando una partida.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 5">
+              <figure>
+                <div class="gallery-frame"><img src="../img/blackjack/03-estados.png" alt="A la izquierda, un cliente que envía PEDIR-CARTA sin haber iniciado sesión y recibe un error de estado. A la derecha, otro que falla la contraseña y la corrige." width="1294" height="741" loading="lazy"></div>
+                <figcaption>El servidor rechaza un mensaje fuera de estado y una contraseña incorrecta.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 5">
+              <figure>
+                <div class="gallery-frame"><img src="../img/blackjack/04-sesion_duplicada.png" alt="A la izquierda, un cliente con la sesión JUGADOR1 abierta. A la derecha, otro que intenta entrar con el mismo usuario y recibe el error «El usuario ya está en uso»." width="1294" height="741" loading="lazy"></div>
+                <figcaption>Control de sesión: el mismo usuario no puede entrar dos veces.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 5">
+              <figure>
+                <div class="gallery-frame"><img src="../img/blackjack/05-desconexion.png" alt="Un jugador sale de la partida con SALIR; su oponente recibe un aviso de que ha terminado la partida y otro de desconexión." width="1294" height="741" loading="lazy"></div>
+                <figcaption>Un jugador abandonando la partida y su oponente es avisado.</figcaption>
+              </figure>
+            </li>
+          </ul>
+          <div class="gallery-bar">
+            <button class="icon-btn gallery-btn" type="button" data-dir="-1" aria-label="Imagen anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <p class="gallery-count" aria-live="polite">1 de 5</p>
+            <button class="icon-btn gallery-btn" type="button" data-dir="1" aria-label="Imagen siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Contexto</h2>
+          <div>
+            <p>Práctica de la asignatura de Redes: un juego de Blackjack para dos jugadores en red, con arquitectura cliente-servidor sobre TCP y comunicación por consola. El servidor tiene que atender a varios clientes a la vez y llevar el control de cada usuario y de cada partida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Mi rol</h2>
+          <div>
+            <p>Proyecto individual. El enunciado definía el protocolo de mensajes entre cliente y servidor, y el profesorado daba como punto de partida un ejemplo de chat en TCP que ya atendía a varios clientes con <code>select()</code>.</p>
+            <p>Sobre esa base desarrollé la lógica del juego y del servicio: la baraja, el reparto y el cálculo de puntos, el emparejamiento de jugadores, el control de turnos y del resultado, el registro y la autenticación de usuarios, el control de sesiones duplicadas, el estado de cada cliente y la gestión de las desconexiones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Cómo funciona</h2>
+          <div>
+            <dl class="rows">
+              <div class="row">
+                <dt>Arquitectura</dt>
+                <dd>Un servidor de un solo proceso atiende a todos los clientes con <code>select()</code>, que vigila a la vez el socket de escucha, el teclado del servidor y los sockets de los clientes. Admite hasta 30 clientes conectados, en el puerto 2060. El cliente es una aplicación de consola que vigila a la vez el teclado y el socket.</dd>
+              </div>
+              <div class="row">
+                <dt>Protocolo</dt>
+                <dd>Mensajes de texto entre cliente y servidor (<code>REGISTRO</code>, <code>USUARIO</code>, <code>PASSWORD</code>, <code>INICIAR-PARTIDA</code>, <code>PEDIR-CARTA</code>, <code>PLANTARME</code> y <code>SALIR</code>), con respuestas que empiezan por <code>+Ok</code> o <code>-Err</code>. Lo define el enunciado, y el servidor lo interpreta y lo hace cumplir.</dd>
+              </div>
+              <div class="row">
+                <dt>Estado de cada cliente</dt>
+                <dd>Cada cliente tiene un estado (sin identificar, con usuario, validado, en espera, en partida o plantado), y el servidor solo acepta los mensajes que tienen sentido en ese estado: no se puede iniciar una partida sin validarse, ni pedir carta sin estar en una, ni volver a pedir después de plantarse.</dd>
+              </div>
+              <div class="row">
+                <dt>Usuarios y sesiones</dt>
+                <dd>Los usuarios se guardan en un fichero de texto plano, como pedía el enunciado, y el registro evita nombres repetidos. El servidor impide que el mismo usuario esté conectado dos veces a la vez y lo libera cuando se desconecta.</dd>
+              </div>
+              <div class="row">
+                <dt>Partidas</dt>
+                <dd>El servidor empareja a los jugadores que piden partida: el primero queda en espera y el segundo la inicia. Baraja las 52 cartas al empezar, las reparte a los dos jugadores, controla los turnos y, cuando los dos se plantan, calcula los puntos, dando al as el valor (1 u 11) que más favorece a cada jugador, y anuncia el resultado a ambos.</dd>
+              </div>
+              <div class="row">
+                <dt>Desconexiones</dt>
+                <dd>Si un jugador sale o pierde la conexión a mitad de partida, el servidor avisa al oponente y libera el usuario del que se ha ido.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Resultado</h2>
+          <div>
+            <p>El resultado es un juego funcional de principio a fin: registro e inicio de sesión, partidas de dos jugadores con turnos y resultado, y control de estados y desconexiones, con varios clientes a la vez.</p>
+            <p>Es una práctica de clase y tiene limitaciones propias: las contraseñas se guardan en texto plano, como pedía el enunciado, y la interfaz es de consola.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Lo que aprendí</h2>
+          <div>
+            <p>Aprendí cómo funciona por dentro una aplicación de red: sockets TCP, un servidor atiende a varios clientes a la vez y un protocolo de mensajes. También cómo un servidor gestiona varias partidas a la vez y empareja a los jugadores,
+              algo que tuve que aprender para poder implementarlo y de lo que antes no sabía nada.</p>
+            <p>Y que, en un servidor, buena parte del trabajo es controlar el estado de cada cliente y decidir qué hacer cuando algo sale mal, como una desconexión a mitad de partida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-grid">
+          <h2 class="block-title">Tecnologías y código</h2>
+          <div>
+            <ul class="tags" aria-label="Tecnologías">
+              <li>C/C++</li>
+              <li>Sockets TCP (POSIX)</li>
+              <li>select()</li>
+              <li>Linux</li>
+              <li>Git y GitHub</li>
+            </ul>
+            <p class="links">
+              <a class="btn btn-primary" href="https://github.com/pablotp02/blackjack-client-server">Ver el código en GitHub</a>
+            </p>
+            <a class="next" href="../index.html#proyectos">Volver a proyectos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Pablo Tovar Pareja</p>
+    </div>
+  </footer>
+</body>
+</html>
